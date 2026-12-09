@@ -1,0 +1,4529 @@
+{
+  "freecad_version": [
+    "1",
+    "1",
+    "4",
+    "20260928 (Git shallow)",
+    "Unknown",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 4fd3bf320)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "counts": {
+    "full_step": 194,
+    "native_instances": 314,
+    "bom_positions": 52,
+    "step_geometry_checks": 42,
+    "urdf_joints": 15,
+    "drives": 11
+  },
+  "assembly_bounding_box_step_mm": [
+    -61.88835938014494,
+    -33.57441595351969,
+    41.875,
+    117.90143042221305,
+    42.150001885887505,
+    363.84300644791773
+  ],
+  "assembly_bounding_box_model_step_subset_mm": [
+    -61.88835938014492,
+    -33.574415953519676,
+    41.875,
+    117.90143042221305,
+    42.150001885887505,
+    363.8430064479177
+  ],
+  "geometry_comparison": {
+    "9f35ebbf2d4653bf4ae907b9efa8dc26372d1f7033cb8ea18afbd8281f2d30c5": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - 91290A101_Alloy Steel Socket Head Screw (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 7.105427357601002e-15,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 1.2664331122990546e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "0855451ce75a6b7de16d8866447ff88af335dd4dc30a56a308e83d9b62bc36bf": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - 92000A013_Passivated 18-8 Stainless Steel Pan Head Phillips Screws (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 7.105427357601002e-15,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.9087442009154375e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "0a294a99723782f8ce3e01505461d10fb77b490b89eee7efcce66ea8ec8dc08e": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - 94459A120_Heat-Set Inserts for Plastic (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 3.552713678800501e-15,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.733562449823718e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "0777ad97d81935b2dc5c36c3aab95eed2d05293ced9c130ad83e1c85c63de050": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - 94459A120_Heat-Set Inserts for Plastic (24).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 7.105427357601002e-15,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 3.5388086795394242e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "980d14dc312576ee77d0be3faa18a85f4473ecc21a557fbd1c2ffdd57330ae09": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - B3B-EH (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 7.354756201944266e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "4d7c9c219691aef328c70966685a8e2ffb391f003f7171f7865c38498647a0f3": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - backhand.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 7.275957614183426e-12,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.698202774462914e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "27b6b6fc4045b9eb8279d0bd932eeae18bbe15f5078e1728ed56a1a4f1f4e9e5": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Base Plate.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 7.32410687763558e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "83832a2b78c264dea3cf6bb984ab0de5d60f8a3acead6dd2161611e754a0adec": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - DC15_A01_CASE_B_DUMMY (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.329070518200751e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "da3d1aec4227c278c400d535501f7f3ad95211f98accc43e9f30f7f6fbe48087": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - DC15_A01_CASE_F_DUMMY (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 4.547473508864641e-13,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 7.588599744428075e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "c12ce5fc3e031f49779fdbcea39d383a54b69a6ed48e532278351e88fd0f042d": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - DC15_A01_CASE_M_DUMMY (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 6.060638241914243e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "b6034ad3a0f216d1feef9c43e83a97b00e8a9b47eec4854a605994d410569c94": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - DC15_A01_HORN_DUMMY (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 7.66938336801217e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "5e6a71cc8473ada2f47c1a81bc4f4908e0605072179177669063426dfc264738": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Dowel Pin (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.684341886080802e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "92d53ddb126bfd0526fb8ebed88a230d4d610ab91675b9d403321548d789f61e": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Finger - Joint 1 (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 9.094947017729282e-13,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.673709283381864e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "f2b32aa9656dc67193ffa4bafbcfc18f559158461e678f9111b4fa8642a8885a": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Finger - Joint 2 (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.685035733124713e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "46b9de13a0f6f88986b1434e600ff94a18e36ad0eb90b2b6619f32875f52879b": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Finger - Joint 3 (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 1.3642420526593924e-12,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.687810274887314e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "6dec64efad4bc2a6de2020fd6d47a938aed4688a4b043a676115db0c0090d91b": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Front Panel.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 1.4210854715202004e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "c365afe77de97635eafd210f8e7e108233cc90d71be29242f2f701cb9ef36205": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - M2 x 8 Screw (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 3.356474311340335e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "5571bc515046a1972f3d78bbb72c71c672e0189226dc0ef09756989f386958a6": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - m3 10mm screw (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 5.684341886080802e-14,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.2711132545550575e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "c7871660fef8a95afa77dcc350616629090a45f34d2fef290717e3cbf3b95f90": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - m3 8mm screw (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 8.526512829121202e-14,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.379404155611337e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "ac4c02baae8809468d1096173d02fb3b44753a12337a9c905dbb70fa8fa8dac7": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - m3 x 6 heat set insert (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 7.105427357601002e-15,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.446439748506845e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "023295edfe9d7061d7756a01658d7c12a41cba67ed88d767dc21f3d85a2d90aa": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - m3 x 8mm heat set insert (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 2.842170943040401e-14,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 3.3893637946200144e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "1a4c1f0dcfd900172594eefb01694eec4c749e8c43030e94e8bc2a603b6f70b9": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - M5 x 6 (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 2.2737367544323206e-13,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 1.1367729634210914e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "0f2e50cb92697c38d7ce89b1918a6e8b68fc68d12d51213d9c0ce5d2dd848125": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - M5x6 Heat Set Insert (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 5.684341886080802e-14,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 1.317802461347752e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "83481df24e9bf21dee62d8f57d2592fa7592ee70e75cce078947e1bcdfe09023": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Motor Panel 1 - Right.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 1.1234667099445444e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "d861d167ae77aa70e16dfc8d233f18a989f6dfaa206642fcf6ca0ca6115e3bc4": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Motor Panel 2 - Left.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 2.1316282072803006e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "9416db31119c0ee14170be19cb1e242a956c3c088e453f2713512e295d9246a9": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Part 1 (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 6.2220715800395656e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "f82d3ca65426a40640e6612bd976ef600d8486824b345f0cc7a50782fdac5aa5": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Pinky - Joint 1.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.690557605084284e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "f0e280fbd69e6fa7512ff3d4e20dea9d951f1264d8d0ea8cdedfec58d072ea0b": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Pinky - Joint 2.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 8.025123320064522e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "d55c44ae6e9b0035514ae0f5df8536dfd372254e695943e578ae47b04700d4e9": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Pinky - Joint 3.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 4.547473508864641e-13,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.3894209828364356e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "c7d5acd32829ef1834280e1235513549ddcd3eeb3dfcdf97e64a308476cbfbd8": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - PL_Metaglove-FingertipIM_A01_Clip_revC_v001_sc (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 1.1102230246251565e-16,
+      "volume_delta_mm3": 2.842170943040401e-14,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 8.883733812211003e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "fb5a9109cdf66c465b393c43ddf3a40f3de8086731a6a28703c4c25753287569": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Pulley (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 1.1368683772161603e-13,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 7.337557957613285e-15,
+      "sample_count_per_direction_max": 14
+    },
+    "33e3438e0889fb6d7a648243b56a3db06f9b7a384b80f297708b1bb91c2b4484": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Thumb - Joint 1.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.440892098500626e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "8579f6048cb188ca1b4c7199e78c6296b30dce9fbbcb04412e5a42956fed7afa": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Thumb - Joint 2.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 3.746176117573999e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "f8258a626df009ce31b7126185e17b1bea9e56349408fb6b05dee22628fb13ba": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Thumb - Joint 3.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 1.3642420526593924e-12,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 3.271825558285333e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "69ce5baaf7fc678fec1c028050588433893bceca0cfbf49cfab4344d7c9c1ac6": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - thumb attachment.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 1.4551915228366852e-11,
+      "area_delta_mm2": 3.637978807091713e-12,
+      "bidirectional_vertex_to_surface_max_mm": 4.30010460551607e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "97bedc5af0d25ba757cb0176c873745d1597438e3c3e8abe77b2be1241fcbf31": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - palm.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 1.0913936421275139e-11,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 4.271574971572196e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "ecc904b842a2807043c3b524e5a24169c775865a44e9bddfe4744d86539db20d": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Thumb Panel - XM430.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 1.0805156823142815e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "6806095c4014a590acd009487614946254e4ba0237a5c08e4e4c7186fd634b33": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Top Panel.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 2.161031364628563e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "3c2be39b20687b5ca63464c0f7b70ce80c4b4638331c4f1b50dc0ff2322f29d3": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - tophand - index + middle.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 9.094947017729282e-13,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 5.240252676230739e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "d77d873c205c66b2b9e09253cb486177e8480655276303b7564501c665f8d7f2": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - tophand - pinky + ring.step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 4.68389771413058e-10,
+      "area_delta_mm2": 1.8280843505635858e-10,
+      "bidirectional_vertex_to_surface_max_mm": 5.35564958840998e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "25a4e84b9f7dfbe4c91295416ce2962f2644a4f073beb65443d6ddf1d97857a2": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - Wrist (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 6.984919309616089e-10,
+      "area_delta_mm2": 3.637978807091713e-12,
+      "bidirectional_vertex_to_surface_max_mm": 2.1390168887322673e-14,
+      "sample_count_per_direction_max": 14
+    },
+    "aba669d3518135304ce33d001a563e6f757f37a54f74c56eab9417227b98d275": {
+      "single_step": "RUKA Full Assembly (XM430 + XL330) - XM430 (1).step",
+      "topology_equal": true,
+      "local_box_max_mm": 0.0,
+      "volume_delta_mm3": 0.0,
+      "area_delta_mm2": 0.0,
+      "bidirectional_vertex_to_surface_max_mm": 6.4047456679787536e-15,
+      "sample_count_per_direction_max": 14
+    }
+  },
+  "mesh_comparison": {
+    "_8464N103_Corrosion_Resistant_Extension_Spring_with_Loop_Ends.stl": {
+      "step_geometry": "5c8aef70172d8cc991578e497d474c75860451438cd4b84d05a4bddbee3f3e75",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0008757783604611546,
+      "mesh_vertex_surface_max_mm": 4.36112097770828e-07,
+      "mesh_vertex_samples": 21
+    },
+    "_91290A011_Alloy_Steel_Socket_Head_Screw.stl": {
+      "step_geometry": "b78932f19c7b44b64d0b40c29d6087a79b94c6e6ac14d18b8c80a1817d96a3a0",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0027865851057529145,
+      "mesh_vertex_surface_max_mm": 0.0005056189305142728,
+      "mesh_vertex_samples": 21
+    },
+    "_91290A101_Alloy_Steel_Socket_Head_Screw.stl": {
+      "step_geometry": "9f35ebbf2d4653bf4ae907b9efa8dc26372d1f7033cb8ea18afbd8281f2d30c5",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0032998727394102367,
+      "mesh_vertex_surface_max_mm": 0.0006985362919034856,
+      "mesh_vertex_samples": 21
+    },
+    "_91290A117_Alloy_Steel_Socket_Head_Screw.stl": {
+      "step_geometry": "2df8a92acd57cc07ca34510bbe462a8ec5e49e1f614d262206a174ab095b377e",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00403320731053336,
+      "mesh_vertex_surface_max_mm": 0.0010608003836876242,
+      "mesh_vertex_samples": 21
+    },
+    "_92000A013_Passivated_18_8_Stainless_Steel_Pan_Head_Phillips_Screws.stl": {
+      "step_geometry": "0855451ce75a6b7de16d8866447ff88af335dd4dc30a56a308e83d9b62bc36bf",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.5767689980460959,
+      "mesh_vertex_surface_max_mm": 0.0006952382346241023,
+      "mesh_vertex_samples": 21
+    },
+    "_94459A120_Heat_Set_Inserts_for_Plastic.stl": {
+      "step_geometry": "4a7e05ee0e9fc1f3c1ee0e6a1aeee4f52ada6e4808ed066238ba64442f3ea0a9",
+      "candidate_count": 4,
+      "local_box_max_delta_mm": 4.460157284946753e-05,
+      "mesh_vertex_surface_max_mm": 0.0007220848135675751,
+      "mesh_vertex_samples": 21
+    },
+    "_94459A120_Heat_Set_Inserts_for_Plastic_1.stl": {
+      "step_geometry": "0a294a99723782f8ce3e01505461d10fb77b490b89eee7efcce66ea8ec8dc08e",
+      "candidate_count": 4,
+      "local_box_max_delta_mm": 0.0001185253022109034,
+      "mesh_vertex_surface_max_mm": 0.0005129786700929804,
+      "mesh_vertex_samples": 21
+    },
+    "_94459A120_Heat_Set_Inserts_for_Plastic_2.stl": {
+      "step_geometry": "0777ad97d81935b2dc5c36c3aab95eed2d05293ced9c130ad83e1c85c63de050",
+      "candidate_count": 4,
+      "local_box_max_delta_mm": 0.00011852530221112545,
+      "mesh_vertex_surface_max_mm": 0.00080869778439691,
+      "mesh_vertex_samples": 21
+    },
+    "B3B_EH.stl": {
+      "step_geometry": "980d14dc312576ee77d0be3faa18a85f4473ecc21a557fbd1c2ffdd57330ae09",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 1.1175870895385742e-07,
+      "mesh_vertex_surface_max_mm": 2.650407255446166e-07,
+      "mesh_vertex_samples": 21
+    },
+    "backhand.stl": {
+      "step_geometry": "4d7c9c219691aef328c70966685a8e2ffb391f003f7171f7865c38498647a0f3",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.005178056944032505,
+      "mesh_vertex_surface_max_mm": 0.0017118419512603404,
+      "mesh_vertex_samples": 21
+    },
+    "Base_Plate.stl": {
+      "step_geometry": "27b6b6fc4045b9eb8279d0bd932eeae18bbe15f5078e1728ed56a1a4f1f4e9e5",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 1.764297486772648e-06,
+      "mesh_vertex_surface_max_mm": 2.1108481561166737e-06,
+      "mesh_vertex_samples": 21
+    },
+    "DC15_A01_CASE_B_DUMMY.stl": {
+      "step_geometry": "83832a2b78c264dea3cf6bb984ab0de5d60f8a3acead6dd2161611e754a0adec",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 6.407500023897228e-07,
+      "mesh_vertex_surface_max_mm": 4.3853626704604113e-07,
+      "mesh_vertex_samples": 21
+    },
+    "DC15_A01_CASE_F_DUMMY.stl": {
+      "step_geometry": "da3d1aec4227c278c400d535501f7f3ad95211f98accc43e9f30f7f6fbe48087",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 6.407502510796803e-07,
+      "mesh_vertex_surface_max_mm": 0.0012524093142056317,
+      "mesh_vertex_samples": 21
+    },
+    "DC15_A01_CASE_M_DUMMY.stl": {
+      "step_geometry": "c12ce5fc3e031f49779fdbcea39d383a54b69a6ed48e532278351e88fd0f042d",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 6.407499313354492e-07,
+      "mesh_vertex_surface_max_mm": 6.804460782870555e-07,
+      "mesh_vertex_samples": 21
+    },
+    "DC15_A01_HORN_DUMMY.stl": {
+      "step_geometry": "b6034ad3a0f216d1feef9c43e83a97b00e8a9b47eec4854a605994d410569c94",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.006562750203706003,
+      "mesh_vertex_surface_max_mm": 7.97212237814194e-06,
+      "mesh_vertex_samples": 21
+    },
+    "Dowel_Pin.stl": {
+      "step_geometry": "5e6a71cc8473ada2f47c1a81bc4f4908e0605072179177669063426dfc264738",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0018333200124860394,
+      "mesh_vertex_surface_max_mm": 3.8052402218175596e-07,
+      "mesh_vertex_samples": 21
+    },
+    "Finger___Joint_1.stl": {
+      "step_geometry": "92d53ddb126bfd0526fb8ebed88a230d4d610ab91675b9d403321548d789f61e",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.001628450432120232,
+      "mesh_vertex_surface_max_mm": 0.0014195407221702877,
+      "mesh_vertex_samples": 21
+    },
+    "Finger___Joint_2.stl": {
+      "step_geometry": "f2b32aa9656dc67193ffa4bafbcfc18f559158461e678f9111b4fa8642a8885a",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0006183341495251682,
+      "mesh_vertex_surface_max_mm": 0.0028141084456147236,
+      "mesh_vertex_samples": 21
+    },
+    "Finger___Joint_3.stl": {
+      "step_geometry": "46b9de13a0f6f88986b1434e600ff94a18e36ad0eb90b2b6619f32875f52879b",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00047781135193325497,
+      "mesh_vertex_surface_max_mm": 0.00037167482873426687,
+      "mesh_vertex_samples": 21
+    },
+    "Front_Panel.stl": {
+      "step_geometry": "6dec64efad4bc2a6de2020fd6d47a938aed4688a4b043a676115db0c0090d91b",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 9.059906105335358e-07,
+      "mesh_vertex_surface_max_mm": 1.0551069928973861e-06,
+      "mesh_vertex_samples": 21
+    },
+    "Half_Dowel_Pin.stl": {
+      "step_geometry": "a0dce80f1a03bfe7def0a9df44773eb544b74607518ef810143ea89de89a8143",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0018333200124860394,
+      "mesh_vertex_surface_max_mm": 3.8145302271062647e-07,
+      "mesh_vertex_samples": 21
+    },
+    "kinova_ruka_adapter.stl": {
+      "step_geometry": "439b74a9eb6d9318bb5d7f8031dfbb5a7d0c4263c0902d7947e913d5de93adf3",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0016981988088389244,
+      "mesh_vertex_surface_max_mm": 0.0035562357316261052,
+      "mesh_vertex_samples": 21
+    },
+    "M2_x_8_Screw.stl": {
+      "step_geometry": "c365afe77de97635eafd210f8e7e108233cc90d71be29242f2f701cb9ef36205",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0027865851057529145,
+      "mesh_vertex_surface_max_mm": 0.000626498494086393,
+      "mesh_vertex_samples": 21
+    },
+    "m3_10mm_screw.stl": {
+      "step_geometry": "5571bc515046a1972f3d78bbb72c71c672e0189226dc0ef09756989f386958a6",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00403320731053336,
+      "mesh_vertex_surface_max_mm": 0.001007074048322294,
+      "mesh_vertex_samples": 21
+    },
+    "m3_8mm_screw.stl": {
+      "step_geometry": "c7871660fef8a95afa77dcc350616629090a45f34d2fef290717e3cbf3b95f90",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 4.947499762364416e-05,
+      "mesh_vertex_surface_max_mm": 0.00046666748066893676,
+      "mesh_vertex_samples": 21
+    },
+    "m3_x_6_heat_set_insert.stl": {
+      "step_geometry": "ac4c02baae8809468d1096173d02fb3b44753a12337a9c905dbb70fa8fa8dac7",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.003424564018937648,
+      "mesh_vertex_surface_max_mm": 0.0013288714273717182,
+      "mesh_vertex_samples": 21
+    },
+    "m3_x_8mm_heat_set_insert.stl": {
+      "step_geometry": "023295edfe9d7061d7756a01658d7c12a41cba67ed88d767dc21f3d85a2d90aa",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.003424564018937648,
+      "mesh_vertex_surface_max_mm": 0.001588977174785392,
+      "mesh_vertex_samples": 21
+    },
+    "M5_x_6.stl": {
+      "step_geometry": "1a4c1f0dcfd900172594eefb01694eec4c749e8c43030e94e8bc2a603b6f70b9",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0062332110239031735,
+      "mesh_vertex_surface_max_mm": 0.0013985959338991079,
+      "mesh_vertex_samples": 21
+    },
+    "M5x6_Heat_Set_Insert.stl": {
+      "step_geometry": "0f2e50cb92697c38d7ce89b1918a6e8b68fc68d12d51213d9c0ce5d2dd848125",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.09105275774394195,
+      "mesh_vertex_surface_max_mm": 0.0016140917653005113,
+      "mesh_vertex_samples": 21
+    },
+    "M6_10_Insert.stl": {
+      "step_geometry": "5a6c54f5e71166d49455a6f159d1f7c8b42f8d70743bb6f9617ba15fce1b742b",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0075908837646885274,
+      "mesh_vertex_surface_max_mm": 0.004419244046274986,
+      "mesh_vertex_samples": 21
+    },
+    "m6_15mm_screw.stl": {
+      "step_geometry": "e1415c5fac54a05b5e5d70a2224798ba6b4fefe659cc5ec28eeafd2922a93888",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00879964919219045,
+      "mesh_vertex_surface_max_mm": 0.002384929770485162,
+      "mesh_vertex_samples": 21
+    },
+    "Motor_Panel_1___Right.stl": {
+      "step_geometry": "83481df24e9bf21dee62d8f57d2592fa7592ee70e75cce078947e1bcdfe09023",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 1.688139342093109e-06,
+      "mesh_vertex_surface_max_mm": 1.8358230633452877e-06,
+      "mesh_vertex_samples": 21
+    },
+    "Motor_Panel_2___Left.stl": {
+      "step_geometry": "d861d167ae77aa70e16dfc8d233f18a989f6dfaa206642fcf6ca0ca6115e3bc4",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 1.688139342093109e-06,
+      "mesh_vertex_surface_max_mm": 1.835823049134433e-06,
+      "mesh_vertex_samples": 21
+    },
+    "Part_1.stl": {
+      "step_geometry": "9416db31119c0ee14170be19cb1e242a956c3c088e453f2713512e295d9246a9",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.018845820589159956,
+      "mesh_vertex_surface_max_mm": 0.000619373915091495,
+      "mesh_vertex_samples": 21
+    },
+    "Pinky___Joint_1.stl": {
+      "step_geometry": "f82d3ca65426a40640e6612bd976ef600d8486824b345f0cc7a50782fdac5aa5",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0007149304088613917,
+      "mesh_vertex_surface_max_mm": 0.0007968982742151565,
+      "mesh_vertex_samples": 21
+    },
+    "Pinky___Joint_2.stl": {
+      "step_geometry": "f0e280fbd69e6fa7512ff3d4e20dea9d951f1264d8d0ea8cdedfec58d072ea0b",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0006195113407336805,
+      "mesh_vertex_surface_max_mm": 0.0008758452443274301,
+      "mesh_vertex_samples": 21
+    },
+    "Pinky___Joint_3.stl": {
+      "step_geometry": "d55c44ae6e9b0035514ae0f5df8536dfd372254e695943e578ae47b04700d4e9",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00047781135506141936,
+      "mesh_vertex_surface_max_mm": 0.0008052950244074468,
+      "mesh_vertex_samples": 21
+    },
+    "PL_Metaglove_FingertipIM_A01_Clip_revC_v001_sc.stl": {
+      "step_geometry": "c7d5acd32829ef1834280e1235513549ddcd3eeb3dfcdf97e64a308476cbfbd8",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 4.46222816918862e-07,
+      "mesh_vertex_surface_max_mm": 6.389100836882244e-05,
+      "mesh_vertex_samples": 21
+    },
+    "Pulley.stl": {
+      "step_geometry": "fb5a9109cdf66c465b393c43ddf3a40f3de8086731a6a28703c4c25753287569",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.014902416033841348,
+      "mesh_vertex_surface_max_mm": 0.001184498841489697,
+      "mesh_vertex_samples": 21
+    },
+    "m3_x_4mm_heat_set_insert.stl": {
+      "step_geometry": "5524d58ee53f1a6caf35dd8c54e893acaf1ea52f46ea62fc16b20f92975802b9",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00014095345148712468,
+      "mesh_vertex_surface_max_mm": 0.0015803121720020098,
+      "mesh_vertex_samples": 21
+    },
+    "Thumb___Joint_1.stl": {
+      "step_geometry": "33e3438e0889fb6d7a648243b56a3db06f9b7a384b80f297708b1bb91c2b4484",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.003091655088764078,
+      "mesh_vertex_surface_max_mm": 0.001415714791896802,
+      "mesh_vertex_samples": 21
+    },
+    "Thumb___Joint_2.stl": {
+      "step_geometry": "8579f6048cb188ca1b4c7199e78c6296b30dce9fbbcb04412e5a42956fed7afa",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.007148482752523222,
+      "mesh_vertex_surface_max_mm": 0.002474117751011029,
+      "mesh_vertex_samples": 21
+    },
+    "Thumb___Joint_3.stl": {
+      "step_geometry": "f8258a626df009ce31b7126185e17b1bea9e56349408fb6b05dee22628fb13ba",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00047781135629598737,
+      "mesh_vertex_surface_max_mm": 0.0010517843293142777,
+      "mesh_vertex_samples": 21
+    },
+    "thumb_attachment.stl": {
+      "step_geometry": "69ce5baaf7fc678fec1c028050588433893bceca0cfbf49cfab4344d7c9c1ac6",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.00806650833616196,
+      "mesh_vertex_surface_max_mm": 0.0013123806097752621,
+      "mesh_vertex_samples": 21
+    },
+    "palm.stl": {
+      "step_geometry": "97bedc5af0d25ba757cb0176c873745d1597438e3c3e8abe77b2be1241fcbf31",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.002710138332635559,
+      "mesh_vertex_surface_max_mm": 0.002358781070352545,
+      "mesh_vertex_samples": 21
+    },
+    "Thumb_Panel___XM430.stl": {
+      "step_geometry": "ecc904b842a2807043c3b524e5a24169c775865a44e9bddfe4744d86539db20d",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 1.0059906045967182e-06,
+      "mesh_vertex_surface_max_mm": 7.602455029440957e-07,
+      "mesh_vertex_samples": 21
+    },
+    "Top_Panel.stl": {
+      "step_geometry": "6806095c4014a590acd009487614946254e4ba0237a5c08e4e4c7186fd634b33",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 8.05990588048644e-07,
+      "mesh_vertex_surface_max_mm": 2.151642247626341e-06,
+      "mesh_vertex_samples": 21
+    },
+    "tophand___index___middle.stl": {
+      "step_geometry": "3c2be39b20687b5ca63464c0f7b70ce80c4b4638331c4f1b50dc0ff2322f29d3",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.016761762765586496,
+      "mesh_vertex_surface_max_mm": 0.003309108422183905,
+      "mesh_vertex_samples": 21
+    },
+    "tophand___pinky___ring.stl": {
+      "step_geometry": "d77d873c205c66b2b9e09253cb486177e8480655276303b7564501c665f8d7f2",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0018765547780317249,
+      "mesh_vertex_surface_max_mm": 0.003709970877022481,
+      "mesh_vertex_samples": 21
+    },
+    "Torsion_Spring.stl": {
+      "step_geometry": "83e41ef270987e9e0a0a6ef36bdb0f3c0f096bc10d05f9247409b2f76bfffed8",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 0.0005398054180680845,
+      "mesh_vertex_surface_max_mm": 2.1978069963686543e-07,
+      "mesh_vertex_samples": 21
+    },
+    "Wrist.stl": {
+      "step_geometry": "25a4e84b9f7dfbe4c91295416ce2962f2644a4f073beb65443d6ddf1d97857a2",
+      "candidate_count": 2,
+      "local_box_max_delta_mm": 1.5823263403073184,
+      "mesh_vertex_surface_max_mm": 0.0002187670946258191,
+      "mesh_vertex_samples": 21
+    },
+    "XM430.stl": {
+      "step_geometry": "aba669d3518135304ce33d001a563e6f757f37a54f74c56eab9417227b98d275",
+      "candidate_count": 1,
+      "local_box_max_delta_mm": 7.347899675380631e-07,
+      "mesh_vertex_surface_max_mm": 1.6987323760986328e-06,
+      "mesh_vertex_samples": 21
+    }
+  },
+  "positions": [
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends",
+      "model_vs_source_mm": 2.0038218502588872e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_1",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_1",
+      "model_vs_source_mm": 6.112319729142702e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_10",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_10",
+      "model_vs_source_mm": 5.730127662413951e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_11",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_11",
+      "model_vs_source_mm": 2.275957200481571e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_12",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_12",
+      "model_vs_source_mm": 1.7763568394002505e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_13",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_13",
+      "model_vs_source_mm": 1.2809491335957507e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_2",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_2",
+      "model_vs_source_mm": 1.2560739669470201e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_3",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_3",
+      "model_vs_source_mm": 1.7763568394002505e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_4",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_4",
+      "model_vs_source_mm": 5.826883674891095e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_5",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_5",
+      "model_vs_source_mm": 1.464821375527116e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_6",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_6",
+      "model_vs_source_mm": 6.808338034409474e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_7",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_8",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_8",
+      "model_vs_source_mm": 2.3092638912203256e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_8464n103_corrosion_resistant_extension_spring_with_loop_ends_9",
+      "urdf_link": "8464n103_corrosion_resistant_extension_spring_with_loop_ends_9",
+      "model_vs_source_mm": 5.86134672753974e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw",
+      "model_vs_source_mm": 3.66205343881779e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_1",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_1",
+      "model_vs_source_mm": 3.972054645195637e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_10",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_11",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_12",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_12",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_13",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_13",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_14",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_14",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_15",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_15",
+      "model_vs_source_mm": 3.552713678800501e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_16",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_16",
+      "model_vs_source_mm": 5.751255320007714e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_17",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_17",
+      "model_vs_source_mm": 1.5987211554602254e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_18",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_18",
+      "model_vs_source_mm": 1.2809491335957507e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_19",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_19",
+      "model_vs_source_mm": 5.329070518200751e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_2",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_2",
+      "model_vs_source_mm": 2.5433559371059917e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_20",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_20",
+      "model_vs_source_mm": 5.728621709910671e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_21",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_21",
+      "model_vs_source_mm": 6.076247672381602e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_22",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_22",
+      "model_vs_source_mm": 3.774758283725532e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_23",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_23",
+      "model_vs_source_mm": 2.220446049250313e-16,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_24",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_24",
+      "model_vs_source_mm": 5.73700698257233e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_25",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_25",
+      "model_vs_source_mm": 1.464821375527116e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_26",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_26",
+      "model_vs_source_mm": 5.329070518200751e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_27",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_27",
+      "model_vs_source_mm": 2.929642751054232e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_28",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_28",
+      "model_vs_source_mm": 7.944109290391274e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_3",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_3",
+      "model_vs_source_mm": 5.786126235883532e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_4",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_4",
+      "model_vs_source_mm": 5.876090692077828e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_5",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_5",
+      "model_vs_source_mm": 5.690583463874556e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_6",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_6",
+      "model_vs_source_mm": 1.0658141036401503e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_7",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_7",
+      "model_vs_source_mm": 1.464821375527116e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_8",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_8",
+      "model_vs_source_mm": 7.944109290391274e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a011_alloy_steel_socket_head_screw_9",
+      "urdf_link": "91290a011_alloy_steel_socket_head_screw_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005732337398800698,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_1",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00034661766053867456,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_10",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006296749976092744,
+      "urdf_vs_step_deg": 5.8407103803201764e-05
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_11",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006584538910215517,
+      "urdf_vs_step_deg": 5.8407103803201764e-05
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_12",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_12",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004920322848327275,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_13",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_13",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006380337466813298,
+      "urdf_vs_step_deg": 5.8407103803201764e-05
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_14",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_14",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0002270238334434828,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_15",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_15",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00042649816340835963,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_2",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00028677477879298296,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_3",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00048427065755738904,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_4",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0001906294929151232,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_5",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00019055836417966024,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_6",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006563053483656389,
+      "urdf_vs_step_deg": 5.8407103803201764e-05
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_7",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00021158805373268754,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_8",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_8",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00024359510943096707,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_91290a101_alloy_steel_socket_head_screw_9",
+      "urdf_link": "91290a101_alloy_steel_socket_head_screw_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00040894635468295514,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_91290a117_alloy_steel_socket_head_screw",
+      "urdf_link": "91290a117_alloy_steel_socket_head_screw",
+      "model_vs_source_mm": 2.95110562224397e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00027040304651524956,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_1",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004657189512445491,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_10",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00045724112143380723,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_11",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006117277124522094,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_12",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_12",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004734888121057928,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_13",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_13",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004208604636102601,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_14",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_14",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00027817223118591354,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_15",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_15",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00033925010619066475,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_16",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_16",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000537298247158552,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_17",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_17",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004118000566051398,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_18",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_18",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004527600231539006,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_19",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_19",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003200465740135201,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_2",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00031957821922744213,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_20",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_20",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005860487796849811,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_21",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_21",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005084498994118124,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_22",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_22",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006553289939041849,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_23",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_23",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004348179767173422,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_24",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_24",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004870944308140144,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_25",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_25",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004102462425598622,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_26",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_26",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000267213460067297,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_27",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_27",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003518717770416926,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_28",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_28",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006957410905720896,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_29",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_29",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005544889470000615,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_3",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00042252151410882255,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_30",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_30",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006191235612930013,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_31",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_31",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00047250883815089755,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_4",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006472619192816757,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_5",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00045037335085605965,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_6",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005001122302649595,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_7",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006019257624124538,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_8",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_8",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004976415548745485,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_9",
+      "urdf_link": "92000a013_passivated_18_8_stainless_steel_pan_head_phillips_screws_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006497274421941523,
+      "urdf_vs_step_deg": 0.00026612550478402136
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_1",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_10",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_10",
+      "model_vs_source_mm": 5.818755025955795e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_11",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_11",
+      "model_vs_source_mm": 8.881784197001252e-16,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_12",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_12",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0014588201172504964,
+      "urdf_vs_step_deg": 0.0003591536628401784
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_13",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_13",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.001408682905777071,
+      "urdf_vs_step_deg": 0.0003591536628401784
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_14",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_14",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_15",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_15",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_16",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_16",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_17",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_17",
+      "model_vs_source_mm": 1.509903313490213e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_18",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_18",
+      "model_vs_source_mm": 2.2486881514489034e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_19",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_19",
+      "model_vs_source_mm": 2.225768740185726e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_2",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_2",
+      "model_vs_source_mm": 1.4888583356622763e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_20",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_20",
+      "model_vs_source_mm": 3.552713678800501e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_21",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_21",
+      "model_vs_source_mm": 1.7763568394002505e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_22",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_22",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_23",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_23",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_24",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_24",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_25",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_25",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_26",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_26",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_27",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_27",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_28",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_28",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_29",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_29",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_3",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_3",
+      "model_vs_source_mm": 5.617333549722722e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_30",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_30",
+      "model_vs_source_mm": 2.220446049250313e-16,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_31",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_31",
+      "model_vs_source_mm": 1.7763568394002505e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_32",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_32",
+      "model_vs_source_mm": 5.85932757518166e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_33",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_33",
+      "model_vs_source_mm": 7.32410687763558e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_34",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_34",
+      "model_vs_source_mm": 5.864374152556756e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_35",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_35",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_36",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_36",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_37",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_37",
+      "model_vs_source_mm": 1.464821375527116e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_38",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_38",
+      "model_vs_source_mm": 2.864289338439558e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_39",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_39",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00022368242316737986,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_4",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_4",
+      "model_vs_source_mm": 3.552713678800501e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_40",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_40",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000695686419495909,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_41",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_41",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00029973695503316094,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_42",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_42",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006917845403755786,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_5",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_5",
+      "model_vs_source_mm": 3.552713678800501e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_6",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_6",
+      "model_vs_source_mm": 5.90221124448794e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_7",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_7",
+      "model_vs_source_mm": 5.706503147070311e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_8",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_8",
+      "model_vs_source_mm": 5.800423916204414e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_94459a120_heat_set_inserts_for_plastic_9",
+      "urdf_link": "94459a120_heat_set_inserts_for_plastic_9",
+      "model_vs_source_mm": 1.5888218580782548e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_b3b_eh",
+      "urdf_link": "b3b_eh",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003260432326894778,
+      "urdf_vs_step_deg": 0.0004191637344369535
+    },
+    {
+      "instance": "Instance_b3b_eh_1",
+      "urdf_link": "b3b_eh_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003698430588810209,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_b3b_eh_10",
+      "urdf_link": "b3b_eh_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004918638584002945,
+      "urdf_vs_step_deg": 0.00047421266079680584
+    },
+    {
+      "instance": "Instance_b3b_eh_11",
+      "urdf_link": "b3b_eh_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005687143353033108,
+      "urdf_vs_step_deg": 0.0005235045931044624
+    },
+    {
+      "instance": "Instance_b3b_eh_12",
+      "urdf_link": "b3b_eh_12",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003361189526140645,
+      "urdf_vs_step_deg": 0.00047421266079680584
+    },
+    {
+      "instance": "Instance_b3b_eh_13",
+      "urdf_link": "b3b_eh_13",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00042409019554256864,
+      "urdf_vs_step_deg": 0.0005235045931044624
+    },
+    {
+      "instance": "Instance_b3b_eh_14",
+      "urdf_link": "b3b_eh_14",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005414142928188613,
+      "urdf_vs_step_deg": 0.00047421266079680584
+    },
+    {
+      "instance": "Instance_b3b_eh_15",
+      "urdf_link": "b3b_eh_15",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00062304049134958,
+      "urdf_vs_step_deg": 0.0005235045931044624
+    },
+    {
+      "instance": "Instance_b3b_eh_2",
+      "urdf_link": "b3b_eh_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005027358268867593,
+      "urdf_vs_step_deg": 0.0004191637344369535
+    },
+    {
+      "instance": "Instance_b3b_eh_3",
+      "urdf_link": "b3b_eh_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005503812272940969,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_b3b_eh_4",
+      "urdf_link": "b3b_eh_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005510372438414986,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_b3b_eh_5",
+      "urdf_link": "b3b_eh_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005136644218393352,
+      "urdf_vs_step_deg": 0.0004191637344369535
+    },
+    {
+      "instance": "Instance_b3b_eh_6",
+      "urdf_link": "b3b_eh_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003251024970446098,
+      "urdf_vs_step_deg": 0.0004191637344369535
+    },
+    {
+      "instance": "Instance_b3b_eh_7",
+      "urdf_link": "b3b_eh_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00038282712814421987,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_b3b_eh_8",
+      "urdf_link": "b3b_eh_8",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004913499766315428,
+      "urdf_vs_step_deg": 0.0005235045931044624
+    },
+    {
+      "instance": "Instance_b3b_eh_9",
+      "urdf_link": "b3b_eh_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004012532599184877,
+      "urdf_vs_step_deg": 0.00047421266079680584
+    },
+    {
+      "instance": "Instance_backhand",
+      "urdf_link": "backhand",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0014556098437964494,
+      "urdf_vs_step_deg": 0.00042536096393464104
+    },
+    {
+      "instance": "Instance_base_plate",
+      "urdf_link": "base_plate",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00044691986527066533,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy",
+      "urdf_link": "dc15_a01_case_b_dummy",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004068633769135006,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_1",
+      "urdf_link": "dc15_a01_case_b_dummy_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005881265948925866,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_2",
+      "urdf_link": "dc15_a01_case_b_dummy_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005927984018135297,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_3",
+      "urdf_link": "dc15_a01_case_b_dummy_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004129358601384418,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_4",
+      "urdf_link": "dc15_a01_case_b_dummy_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00045892370947499587,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_5",
+      "urdf_link": "dc15_a01_case_b_dummy_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005829884971296955,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_6",
+      "urdf_link": "dc15_a01_case_b_dummy_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00041166232112100373,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_b_dummy_7",
+      "urdf_link": "dc15_a01_case_b_dummy_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000619832110538312,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy",
+      "urdf_link": "dc15_a01_case_f_dummy",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003853328798726154,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_1",
+      "urdf_link": "dc15_a01_case_f_dummy_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005643046286893137,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_2",
+      "urdf_link": "dc15_a01_case_f_dummy_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005648300469037925,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_3",
+      "urdf_link": "dc15_a01_case_f_dummy_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00039797415880645843,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_4",
+      "urdf_link": "dc15_a01_case_f_dummy_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004898842382722643,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_5",
+      "urdf_link": "dc15_a01_case_f_dummy_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005646707199746115,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_6",
+      "urdf_link": "dc15_a01_case_f_dummy_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004209737465105537,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_f_dummy_7",
+      "urdf_link": "dc15_a01_case_f_dummy_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006203159249049242,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy",
+      "urdf_link": "dc15_a01_case_m_dummy",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00038367129286338554,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_1",
+      "urdf_link": "dc15_a01_case_m_dummy_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005623850412652885,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_2",
+      "urdf_link": "dc15_a01_case_m_dummy_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005636417121229418,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_3",
+      "urdf_link": "dc15_a01_case_m_dummy_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003953275687354484,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_4",
+      "urdf_link": "dc15_a01_case_m_dummy_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000492077058317674,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_5",
+      "urdf_link": "dc15_a01_case_m_dummy_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005655173042276468,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_6",
+      "urdf_link": "dc15_a01_case_m_dummy_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004225581239916254,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_case_m_dummy_7",
+      "urdf_link": "dc15_a01_case_m_dummy_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006217438681138728,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy",
+      "urdf_link": "dc15_a01_horn_dummy",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00038283497143382805,
+      "urdf_vs_step_deg": 0.00039309207346605035
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_1",
+      "urdf_link": "dc15_a01_horn_dummy_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005612514784909522,
+      "urdf_vs_step_deg": 0.00039309207346605035
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_2",
+      "urdf_link": "dc15_a01_horn_dummy_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005603911177350026,
+      "urdf_vs_step_deg": 0.00039309207346605035
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_3",
+      "urdf_link": "dc15_a01_horn_dummy_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00039752094696026286,
+      "urdf_vs_step_deg": 0.00039309207346605035
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_4",
+      "urdf_link": "dc15_a01_horn_dummy_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004978599189765464,
+      "urdf_vs_step_deg": 0.0005028719529036607
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_5",
+      "urdf_link": "dc15_a01_horn_dummy_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005639382737389064,
+      "urdf_vs_step_deg": 0.0005028719529036607
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_6",
+      "urdf_link": "dc15_a01_horn_dummy_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00042633784771155313,
+      "urdf_vs_step_deg": 0.0005028719529036607
+    },
+    {
+      "instance": "Instance_dc15_a01_horn_dummy_7",
+      "urdf_link": "dc15_a01_horn_dummy_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006223327631677077,
+      "urdf_vs_step_deg": 0.0005028719529036607
+    },
+    {
+      "instance": "Instance_dowel_pin",
+      "urdf_link": "dowel_pin",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_1",
+      "urdf_link": "dowel_pin_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.001496457247219811,
+      "urdf_vs_step_deg": 0.0004471883473688985
+    },
+    {
+      "instance": "Instance_dowel_pin_10",
+      "urdf_link": "dowel_pin_10",
+      "model_vs_source_mm": 7.160723346098895e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_11",
+      "urdf_link": "dowel_pin_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_12",
+      "urdf_link": "dowel_pin_12",
+      "model_vs_source_mm": 8.881784197001252e-16,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_13",
+      "urdf_link": "dowel_pin_13",
+      "model_vs_source_mm": 5.731332139511976e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_14",
+      "urdf_link": "dowel_pin_14",
+      "model_vs_source_mm": 3.03543989777123e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_15",
+      "urdf_link": "dowel_pin_15",
+      "model_vs_source_mm": 2.9777166713245526e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_2",
+      "urdf_link": "dowel_pin_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_3",
+      "urdf_link": "dowel_pin_3",
+      "model_vs_source_mm": 7.944109290391274e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_4",
+      "urdf_link": "dowel_pin_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_5",
+      "urdf_link": "dowel_pin_5",
+      "model_vs_source_mm": 1.246617817651181e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_6",
+      "urdf_link": "dowel_pin_6",
+      "model_vs_source_mm": 5.78476270900331e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_dowel_pin_7",
+      "urdf_link": "dowel_pin_7",
+      "model_vs_source_mm": 1.432144669219779e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00166414867363101,
+      "urdf_vs_step_deg": 0.00044850347597957807
+    },
+    {
+      "instance": "Instance_dowel_pin_8",
+      "urdf_link": "dowel_pin_8",
+      "model_vs_source_mm": 5.84378204479065e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0018311569789727662,
+      "urdf_vs_step_deg": 0.0005445791036322589
+    },
+    {
+      "instance": "Instance_dowel_pin_9",
+      "urdf_link": "dowel_pin_9",
+      "model_vs_source_mm": 1.37882369488729e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_finger___joint_1",
+      "urdf_link": "finger___joint_1",
+      "model_vs_source_mm": 5.731332139511976e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0016829230507870235,
+      "urdf_vs_step_deg": 0.0003795290352286429
+    },
+    {
+      "instance": "Instance_finger___joint_1_1",
+      "urdf_link": "finger___joint_1_1",
+      "model_vs_source_mm": 2.0097183471152322e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017066368137180206,
+      "urdf_vs_step_deg": 0.00036271616528438244
+    },
+    {
+      "instance": "Instance_finger___joint_1_2",
+      "urdf_link": "finger___joint_1_2",
+      "model_vs_source_mm": 2.5864145986817697e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.001783995873801215,
+      "urdf_vs_step_deg": 0.0004524871451394574
+    },
+    {
+      "instance": "Instance_finger___joint_2",
+      "urdf_link": "finger___joint_2",
+      "model_vs_source_mm": 5.684341886080802e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017203863722051007,
+      "urdf_vs_step_deg": 0.00044740020081235343
+    },
+    {
+      "instance": "Instance_finger___joint_2_1",
+      "urdf_link": "finger___joint_2_1",
+      "model_vs_source_mm": 1.5888218580782548e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017291510357607598,
+      "urdf_vs_step_deg": 0.0004251346989576632
+    },
+    {
+      "instance": "Instance_finger___joint_2_2",
+      "urdf_link": "finger___joint_2_2",
+      "model_vs_source_mm": 3.972054645195637e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017585134874183125,
+      "urdf_vs_step_deg": 0.0006320670306081411
+    },
+    {
+      "instance": "Instance_finger___joint_3",
+      "urdf_link": "finger___joint_3",
+      "model_vs_source_mm": 5.712030027927116e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017188011833101059,
+      "urdf_vs_step_deg": 0.000572820402396701
+    },
+    {
+      "instance": "Instance_finger___joint_3_1",
+      "urdf_link": "finger___joint_3_1",
+      "model_vs_source_mm": 1.2809491335957507e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017360060985761893,
+      "urdf_vs_step_deg": 0.0005678692350556958
+    },
+    {
+      "instance": "Instance_finger___joint_3_2",
+      "urdf_link": "finger___joint_3_2",
+      "model_vs_source_mm": 6.14578393225649e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0018155754215530547,
+      "urdf_vs_step_deg": 0.0005019143493968507
+    },
+    {
+      "instance": "Instance_front_panel",
+      "urdf_link": "front_panel",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00044689401899954655,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_half_dowel_pin",
+      "urdf_link": "half_dowel_pin",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_kinova_ruka_adapter",
+      "urdf_link": "kinova_ruka_adapter",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw",
+      "urdf_link": "m2_x_8_screw",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_1",
+      "urdf_link": "m2_x_8_screw_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_10",
+      "urdf_link": "m2_x_8_screw_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00022421484901290046,
+      "urdf_vs_step_deg": 0.00022609370557802322
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_11",
+      "urdf_link": "m2_x_8_screw_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00030331948673717165,
+      "urdf_vs_step_deg": 0.00022609370557802322
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_12",
+      "urdf_link": "m2_x_8_screw_12",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006938295912341945,
+      "urdf_vs_step_deg": 0.00022609370557802322
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_13",
+      "urdf_link": "m2_x_8_screw_13",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006963064356653623,
+      "urdf_vs_step_deg": 0.00022609370557802322
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_2",
+      "urdf_link": "m2_x_8_screw_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_3",
+      "urdf_link": "m2_x_8_screw_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_4",
+      "urdf_link": "m2_x_8_screw_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_5",
+      "urdf_link": "m2_x_8_screw_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_6",
+      "urdf_link": "m2_x_8_screw_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_7",
+      "urdf_link": "m2_x_8_screw_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_8",
+      "urdf_link": "m2_x_8_screw_8",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m2_x_8_screw_9",
+      "urdf_link": "m2_x_8_screw_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m3_10mm_screw",
+      "urdf_link": "m3_10mm_screw",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0002315190867455668,
+      "urdf_vs_step_deg": 0.0004979894155781039
+    },
+    {
+      "instance": "Instance_m3_10mm_screw_1",
+      "urdf_link": "m3_10mm_screw_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00024003274209959664,
+      "urdf_vs_step_deg": 0.0004458856878386541
+    },
+    {
+      "instance": "Instance_m3_10mm_screw_2",
+      "urdf_link": "m3_10mm_screw_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006955916383049927,
+      "urdf_vs_step_deg": 0.0004458856878386541
+    },
+    {
+      "instance": "Instance_m3_10mm_screw_3",
+      "urdf_link": "m3_10mm_screw_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00025241036743634356,
+      "urdf_vs_step_deg": 0.0004458856878386541
+    },
+    {
+      "instance": "Instance_m3_10mm_screw_4",
+      "urdf_link": "m3_10mm_screw_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006472873147607209,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_m3_10mm_screw_5",
+      "urdf_link": "m3_10mm_screw_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00018935110568676152,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_m3_8mm_screw",
+      "urdf_link": "m3_8mm_screw",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00022290769490067314,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_8mm_screw_1",
+      "urdf_link": "m3_8mm_screw_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00016807603437588028,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_8mm_screw_2",
+      "urdf_link": "m3_8mm_screw_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003075905825737416,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_8mm_screw_3",
+      "urdf_link": "m3_8mm_screw_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00028735811435168316,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert",
+      "urdf_link": "m3_x_6_heat_set_insert",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00031182583080904743,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_1",
+      "urdf_link": "m3_x_6_heat_set_insert_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00025746023342530344,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_2",
+      "urdf_link": "m3_x_6_heat_set_insert_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00018254446004173304,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_3",
+      "urdf_link": "m3_x_6_heat_set_insert_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006377051526903586,
+      "urdf_vs_step_deg": 0.00034640912224071424
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_4",
+      "urdf_link": "m3_x_6_heat_set_insert_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006743688927683884,
+      "urdf_vs_step_deg": 0.00044588241826204467
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_5",
+      "urdf_link": "m3_x_6_heat_set_insert_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00023965693417088532,
+      "urdf_vs_step_deg": 0.00033421721565115366
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_6",
+      "urdf_link": "m3_x_6_heat_set_insert_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0001913762367242189,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_x_6_heat_set_insert_7",
+      "urdf_link": "m3_x_6_heat_set_insert_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003243381309083736,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m3_x_8mm_heat_set_insert",
+      "urdf_link": "m3_x_8mm_heat_set_insert",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0002526141513360782,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_m3_x_8mm_heat_set_insert_1",
+      "urdf_link": "m3_x_8mm_heat_set_insert_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0002374220345235533,
+      "urdf_vs_step_deg": 0.00040109918802500033
+    },
+    {
+      "instance": "Instance_m5_x_6",
+      "urdf_link": "m5_x_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m5_x_6_1",
+      "urdf_link": "m5_x_6_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m5_x_6_10",
+      "urdf_link": "m5_x_6_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006597064533610777,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_11",
+      "urdf_link": "m5_x_6_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000722850285026934,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m5_x_6_2",
+      "urdf_link": "m5_x_6_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000738735571722525,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_3",
+      "urdf_link": "m5_x_6_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006712589886005198,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_4",
+      "urdf_link": "m5_x_6_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0007286541201171155,
+      "urdf_vs_step_deg": 0.0004742126607766295
+    },
+    {
+      "instance": "Instance_m5_x_6_5",
+      "urdf_link": "m5_x_6_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0007181386765786855,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_6",
+      "urdf_link": "m5_x_6_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0007037394735062329,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_7",
+      "urdf_link": "m5_x_6_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006819379543040428,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_8",
+      "urdf_link": "m5_x_6_8",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0007128983361929601,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5_x_6_9",
+      "urdf_link": "m5_x_6_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006504283648693741,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert",
+      "urdf_link": "m5x6_heat_set_insert",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_1",
+      "urdf_link": "m5x6_heat_set_insert_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_10",
+      "urdf_link": "m5x6_heat_set_insert_10",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006762470038805066,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_11",
+      "urdf_link": "m5x6_heat_set_insert_11",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006310745917542439,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_2",
+      "urdf_link": "m5x6_heat_set_insert_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0007627089253493099,
+      "urdf_vs_step_deg": 0.00042321000735339695
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_3",
+      "urdf_link": "m5x6_heat_set_insert_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0007695365497464355,
+      "urdf_vs_step_deg": 0.00042321000735339695
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_4",
+      "urdf_link": "m5x6_heat_set_insert_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006137949895158384,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_5",
+      "urdf_link": "m5x6_heat_set_insert_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006954783320581397,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_6",
+      "urdf_link": "m5x6_heat_set_insert_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.000688457185013781,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_7",
+      "urdf_link": "m5x6_heat_set_insert_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006837075008393524,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_8",
+      "urdf_link": "m5x6_heat_set_insert_8",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006526030499340293,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m5x6_heat_set_insert_9",
+      "urdf_link": "m5x6_heat_set_insert_9",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00062088840605998,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_m6_10_insert",
+      "urdf_link": "m6_10_insert",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_10_insert_1",
+      "urdf_link": "m6_10_insert_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_10_insert_2",
+      "urdf_link": "m6_10_insert_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_10_insert_3",
+      "urdf_link": "m6_10_insert_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_15mm_screw",
+      "urdf_link": "m6_15mm_screw",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_15mm_screw_1",
+      "urdf_link": "m6_15mm_screw_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_15mm_screw_2",
+      "urdf_link": "m6_15mm_screw_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_m6_15mm_screw_3",
+      "urdf_link": "m6_15mm_screw_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_motor_panel_1___right",
+      "urdf_link": "motor_panel_1___right",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00044691986526640453,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_motor_panel_2___left",
+      "urdf_link": "motor_panel_2___left",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00044691986526847053,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_part_1",
+      "urdf_link": "part_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004096796046897091,
+      "urdf_vs_step_deg": 0.00047421266079680584
+    },
+    {
+      "instance": "Instance_part_1_1",
+      "urdf_link": "part_1_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005997822143636197,
+      "urdf_vs_step_deg": 0.000474209586514476
+    },
+    {
+      "instance": "Instance_part_1_2",
+      "urdf_link": "part_1_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0002556326738795177,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    },
+    {
+      "instance": "Instance_pinky___joint_1",
+      "urdf_link": "pinky___joint_1",
+      "model_vs_source_mm": 7.108895957933346e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017791283109961059,
+      "urdf_vs_step_deg": 0.0004242421780418226
+    },
+    {
+      "instance": "Instance_pinky___joint_2",
+      "urdf_link": "pinky___joint_2",
+      "model_vs_source_mm": 4.440892098500626e-16,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0017786233139073966,
+      "urdf_vs_step_deg": 0.00042424561445386644
+    },
+    {
+      "instance": "Instance_pinky___joint_3",
+      "urdf_link": "pinky___joint_3",
+      "model_vs_source_mm": 5.863491315060913e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.001778615341557895,
+      "urdf_vs_step_deg": 0.0004242421780418226
+    },
+    {
+      "instance": "Instance_pl_metaglove_fingertipim_a01_clip_revc_v001_sc",
+      "urdf_link": "pl_metaglove_fingertipim_a01_clip_revc_v001_sc",
+      "model_vs_source_mm": 5.908650327799391e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0021462172693611312,
+      "urdf_vs_step_deg": 0.0008783667089460323
+    },
+    {
+      "instance": "Instance_pl_metaglove_fingertipim_a01_clip_revc_v001_sc_1",
+      "urdf_link": "pl_metaglove_fingertipim_a01_clip_revc_v001_sc_1",
+      "model_vs_source_mm": 5.695433295429594e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0021541057223290897,
+      "urdf_vs_step_deg": 0.0008749542974442193
+    },
+    {
+      "instance": "Instance_pl_metaglove_fingertipim_a01_clip_revc_v001_sc_2",
+      "urdf_link": "pl_metaglove_fingertipim_a01_clip_revc_v001_sc_2",
+      "model_vs_source_mm": 6.204547701064548e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0019448288866352563,
+      "urdf_vs_step_deg": 0.00058199564580066
+    },
+    {
+      "instance": "Instance_pulley",
+      "urdf_link": "pulley",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00037563537317838205,
+      "urdf_vs_step_deg": 0.0004969754719169428
+    },
+    {
+      "instance": "Instance_pulley_1",
+      "urdf_link": "pulley_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005515792805295663,
+      "urdf_vs_step_deg": 0.0004969754719169428
+    },
+    {
+      "instance": "Instance_pulley_2",
+      "urdf_link": "pulley_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005492746714317276,
+      "urdf_vs_step_deg": 0.0004969754719169428
+    },
+    {
+      "instance": "Instance_pulley_3",
+      "urdf_link": "pulley_3",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0003925993406496298,
+      "urdf_vs_step_deg": 0.0004969754719169428
+    },
+    {
+      "instance": "Instance_pulley_4",
+      "urdf_link": "pulley_4",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005185838296053771,
+      "urdf_vs_step_deg": 0.00029893296533600733
+    },
+    {
+      "instance": "Instance_pulley_5",
+      "urdf_link": "pulley_5",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005706821120803151,
+      "urdf_vs_step_deg": 0.00029893296533600733
+    },
+    {
+      "instance": "Instance_pulley_6",
+      "urdf_link": "pulley_6",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004428368127995409,
+      "urdf_vs_step_deg": 0.00029893296533600733
+    },
+    {
+      "instance": "Instance_pulley_7",
+      "urdf_link": "pulley_7",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0006337775410967068,
+      "urdf_vs_step_deg": 0.00029893296533600733
+    },
+    {
+      "instance": "Instance_root",
+      "urdf_link": "root",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_thumb___joint_1",
+      "urdf_link": "thumb___joint_1",
+      "model_vs_source_mm": 8.881784197001252e-15,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0010890726379338559,
+      "urdf_vs_step_deg": 0.0005665764397502682
+    },
+    {
+      "instance": "Instance_thumb___joint_2",
+      "urdf_link": "thumb___joint_2",
+      "model_vs_source_mm": 1.432144669219779e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0013121159581050647,
+      "urdf_vs_step_deg": 0.0006094963230793837
+    },
+    {
+      "instance": "Instance_thumb___joint_3",
+      "urdf_link": "thumb___joint_3",
+      "model_vs_source_mm": 2.9777166713245526e-14,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0013387820398236489,
+      "urdf_vs_step_deg": 0.00018901399329251944
+    },
+    {
+      "instance": "Instance_thumb_attachment",
+      "urdf_link": "thumb_attachment",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0014638208205418315,
+      "urdf_vs_step_deg": 0.00042536096393464104
+    },
+    {
+      "instance": "Instance_thumb_attachment001",
+      "urdf_link": "thumb_attachment",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0014638208205418315,
+      "urdf_vs_step_deg": 0.00042536096393464104
+    },
+    {
+      "instance": "Instance_thumb_panel___xm430",
+      "urdf_link": "thumb_panel___xm430",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00044691986526742563,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_top_panel",
+      "urdf_link": "top_panel",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004469198652732907,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_tophand___index___middle",
+      "urdf_link": "tophand___index___middle",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0014636679964525607,
+      "urdf_vs_step_deg": 0.00042536096393464104
+    },
+    {
+      "instance": "Instance_tophand___pinky___ring",
+      "urdf_link": "tophand___pinky___ring",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0014991596885555432,
+      "urdf_vs_step_deg": 0.00042536096393464104
+    },
+    {
+      "instance": "Instance_torsion_spring",
+      "urdf_link": "torsion_spring",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": false
+    },
+    {
+      "instance": "Instance_wrist",
+      "urdf_link": "wrist",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004469198651876842,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_wrist_1",
+      "urdf_link": "wrist_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0004467884389325231,
+      "urdf_vs_step_deg": 0.00030330962169955455
+    },
+    {
+      "instance": "Instance_xm430",
+      "urdf_link": "xm430",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00040839944647764575,
+      "urdf_vs_step_deg": 0.00047421266079680584
+    },
+    {
+      "instance": "Instance_xm430_1",
+      "urdf_link": "xm430_1",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.0005807565334071607,
+      "urdf_vs_step_deg": 0.000474209586514476
+    },
+    {
+      "instance": "Instance_xm430_2",
+      "urdf_link": "xm430_2",
+      "model_vs_source_mm": 0.0,
+      "model_vs_source_deg": 0.0,
+      "matched_step": true,
+      "urdf_vs_step_mm": 0.00025619333433297357,
+      "urdf_vs_step_deg": 0.00021841258711674527
+    }
+  ],
+  "pin_axis_comparison": [
+    {
+      "joint": "revolute_1",
+      "pin": "dowel_pin_5",
+      "axis_offset_mm": 3.7150187691367766e-05,
+      "axis_angle_deg": 0.0002800722317751015
+    },
+    {
+      "joint": "revolute_1_1",
+      "pin": "dowel_pin_13",
+      "axis_offset_mm": 2.7916358967512116e-05,
+      "axis_angle_deg": 0.00021045914971135082
+    },
+    {
+      "joint": "revolute_1_2",
+      "pin": "dowel_pin_9",
+      "axis_offset_mm": 3.443896724671105e-05,
+      "axis_angle_deg": 0.00025963255179298385
+    },
+    {
+      "joint": "revolute_1_3",
+      "pin": "dowel_pin_15",
+      "axis_offset_mm": 7.427532319799196e-15,
+      "axis_angle_deg": 0.0
+    },
+    {
+      "joint": "revolute_1_4",
+      "pin": "dowel_pin_1",
+      "axis_offset_mm": 0.0008958957850659465,
+      "axis_angle_deg": 0.0002774035550581771
+    },
+    {
+      "joint": "revolute_1_5",
+      "pin": "dowel_pin_7",
+      "axis_offset_mm": 0.0010012750169411564,
+      "axis_angle_deg": 0.00017875412354225912
+    },
+    {
+      "joint": "revolute_2",
+      "pin": "dowel_pin_6",
+      "axis_offset_mm": 3.050815991508787e-05,
+      "axis_angle_deg": 0.00022999852681751577
+    },
+    {
+      "joint": "revolute_2_1",
+      "pin": "dowel_pin_2",
+      "axis_offset_mm": 8.969653690745327e-05,
+      "axis_angle_deg": 0.0003294380126358865
+    },
+    {
+      "joint": "revolute_2_2",
+      "pin": "dowel_pin_12",
+      "axis_offset_mm": 2.791635879121613e-05,
+      "axis_angle_deg": 0.00021045914971349415
+    },
+    {
+      "joint": "revolute_2_3",
+      "pin": "dowel_pin_10",
+      "axis_offset_mm": 3.0508159286859215e-05,
+      "axis_angle_deg": 0.0002299985268333691
+    },
+    {
+      "joint": "revolute_2_4",
+      "pin": "dowel_pin_14",
+      "axis_offset_mm": 1.440152157860704e-14,
+      "axis_angle_deg": 6.556881449863406e-15
+    },
+    {
+      "joint": "revolute_2_5",
+      "pin": "dowel_pin_8",
+      "axis_offset_mm": 0.001195704390175784,
+      "axis_angle_deg": 0.00018216905662051937
+    },
+    {
+      "joint": "revolute_3",
+      "pin": "dowel_pin",
+      "axis_offset_mm": 6.389334435853877e-05,
+      "axis_angle_deg": 0.000259632551804358
+    },
+    {
+      "joint": "revolute_4",
+      "pin": "dowel_pin_4",
+      "axis_offset_mm": 7.069050884543247e-05,
+      "axis_angle_deg": 0.00025963255179425215
+    },
+    {
+      "joint": "revolute_5",
+      "pin": "dowel_pin_3",
+      "axis_offset_mm": 4.47804662401876e-15,
+      "axis_angle_deg": 7.578590846475138e-15
+    }
+  ],
+  "native_solver": {
+    "neutral_status": 0,
+    "neutral_max_mm": 3.552713678800501e-15,
+    "neutral_max_deg": 0.0,
+    "motion_tests": [
+      {
+        "joint": "revolute_1",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 4.999999999999943,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.000003103333256,
+        "connector_gap_before_solve_mm": 0.12499999999999956,
+        "connector_gap_after_solve_mm": 2.5121479338940403e-15,
+        "max_movement_residual_mm": 1.831026719408895e-15,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_1_1",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.12499999999998579,
+        "connector_gap_after_solve_mm": 7.105427357601002e-15,
+        "max_movement_residual_mm": 7.32410687763558e-15,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_1_2",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 4.999994158035378,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 1.1234667099445444e-14,
+        "max_movement_residual_mm": 3.580361673049448e-15,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_1_3",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.000957140049081,
+        "connector_gap_before_solve_mm": 0.1250000000000071,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 1.4210854715202004e-14,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_1_4",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.000000000000028,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 4.999999038680272,
+        "connector_gap_before_solve_mm": 0.1250000000000071,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 5.838379887828465e-14,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_1_5",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 4.999999999999972,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.000003461111049,
+        "connector_gap_before_solve_mm": 0.12500000000001066,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 5.728750807065808e-14,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_2",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.000000000000057,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 4.999999487424361,
+        "connector_gap_before_solve_mm": 0.12500000000000222,
+        "connector_gap_after_solve_mm": 8.881784197001252e-15,
+        "max_movement_residual_mm": 8.881784197001252e-16,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_2_1",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 4.999999999999943,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 5.701662731533487e-14,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_2_2",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 1.0048591735576161e-14,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_2_3",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.000002889309201,
+        "connector_gap_before_solve_mm": 0.12499999999999645,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_2_4",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 4.999999999999943,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.132276072364618,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_2_5",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 4.999999450724971,
+        "connector_gap_before_solve_mm": 0.1250000000000071,
+        "connector_gap_after_solve_mm": 8.881784197001252e-16,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_3",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.00000161929313,
+        "connector_gap_before_solve_mm": 0.12500000000000355,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 1.1369746240643762e-13,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_4",
+        "solver_status": 0,
+        "input_deg": -5,
+        "result_deg": -5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": -5.000000903330488,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 1.9860273225978185e-15,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "revolute_5",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 4.999474750131952,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 2.95110562224397e-14,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_1",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_2",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_3",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_4",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_5",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_6",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "dc15_a01_horn_dummy_7",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "xm430",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "xm430_1",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      },
+      {
+        "joint": "xm430_2",
+        "solver_status": 0,
+        "input_deg": 5,
+        "result_deg": 5.0,
+        "correction_solver_status": 0,
+        "corrected_angle_deg": 5.0,
+        "connector_gap_before_solve_mm": 0.125,
+        "connector_gap_after_solve_mm": 0.0,
+        "max_movement_residual_mm": 0.0,
+        "max_rotation_residual_deg": 0.0
+      }
+    ],
+    "scripted_limit_tests": [
+      {
+        "joint": "Joint_revolute_1",
+        "min_deg": 0.0,
+        "max_deg": 139.99994540903614,
+        "rejected_outside_deg": [
+          -1.0,
+          140.99994540903614
+        ]
+      },
+      {
+        "joint": "Joint_revolute_1_1",
+        "min_deg": 0.0,
+        "max_deg": 112.00007091878793,
+        "rejected_outside_deg": [
+          -1.0,
+          113.00007091878793
+        ]
+      },
+      {
+        "joint": "Joint_revolute_1_2",
+        "min_deg": 0.0,
+        "max_deg": 139.99994540903614,
+        "rejected_outside_deg": [
+          -1.0,
+          140.99994540903614
+        ]
+      },
+      {
+        "joint": "Joint_revolute_1_3",
+        "min_deg": 0.0,
+        "max_deg": 109.99987525598623,
+        "rejected_outside_deg": [
+          -1.0,
+          110.99987525598623
+        ]
+      },
+      {
+        "joint": "Joint_revolute_1_4",
+        "min_deg": -177.99564159313667,
+        "max_deg": 22.00427223466073,
+        "rejected_outside_deg": [
+          -178.99564159313667,
+          23.00427223466073
+        ]
+      },
+      {
+        "joint": "Joint_revolute_1_5",
+        "min_deg": 0.0,
+        "max_deg": 139.99994540903614,
+        "rejected_outside_deg": [
+          -1.0,
+          140.99994540903614
+        ]
+      },
+      {
+        "joint": "Joint_revolute_2",
+        "min_deg": -13.104518802893649,
+        "max_deg": 106.89558992196743,
+        "rejected_outside_deg": [
+          -14.104518802893649,
+          107.89558992196743
+        ]
+      },
+      {
+        "joint": "Joint_revolute_2_1",
+        "min_deg": -110.01820990543041,
+        "max_deg": 29.981735503605716,
+        "rejected_outside_deg": [
+          -111.01820990543041,
+          30.981735503605716
+        ]
+      },
+      {
+        "joint": "Joint_revolute_2_2",
+        "min_deg": 0.0,
+        "max_deg": 120.0002806121996,
+        "rejected_outside_deg": [
+          -1.0,
+          121.0002806121996
+        ]
+      },
+      {
+        "joint": "Joint_revolute_2_3",
+        "min_deg": -13.104518802893649,
+        "max_deg": 106.89558992196743,
+        "rejected_outside_deg": [
+          -14.104518802893649,
+          107.89558992196743
+        ]
+      },
+      {
+        "joint": "Joint_revolute_2_4",
+        "min_deg": -31.44186114871711,
+        "max_deg": 88.55807568880543,
+        "rejected_outside_deg": [
+          -32.44186114871711,
+          89.55807568880543
+        ]
+      },
+      {
+        "joint": "Joint_revolute_2_5",
+        "min_deg": -13.104518802893649,
+        "max_deg": 106.89558992196743,
+        "rejected_outside_deg": [
+          -14.104518802893649,
+          107.89558992196743
+        ]
+      },
+      {
+        "joint": "Joint_revolute_3",
+        "min_deg": 0.0,
+        "max_deg": 139.99994540903614,
+        "rejected_outside_deg": [
+          -1.0,
+          140.99994540903614
+        ]
+      },
+      {
+        "joint": "Joint_revolute_4",
+        "min_deg": -139.99994540903614,
+        "max_deg": 5.088885085637043e-14,
+        "rejected_outside_deg": [
+          -140.99994540903614,
+          1.0000000000000508
+        ]
+      }
+    ]
+  },
+  "joint_references": [
+    {
+      "joint": "Joint_revolute_1",
+      "property": "Reference1",
+      "component": "Rigid_finger___joint_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_1",
+      "property": "Reference1",
+      "component": "Rigid_pinky___joint_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_1",
+      "property": "Reference2",
+      "component": "Rigid_pinky___joint_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_2",
+      "property": "Reference1",
+      "component": "Rigid_finger___joint_1_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_2",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_2_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_3",
+      "property": "Reference1",
+      "component": "Rigid_dowel_pin_3",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_3",
+      "property": "Reference2",
+      "component": "Rigid_dowel_pin_15",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_4",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_4",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_1_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_5",
+      "property": "Reference1",
+      "component": "Rigid_finger___joint_1_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_1_5",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_2_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2",
+      "property": "Reference1",
+      "component": "Rigid_finger___joint_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_3",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_1",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_1",
+      "property": "Reference2",
+      "component": "Rigid_pinky___joint_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_2",
+      "property": "Reference1",
+      "component": "Rigid_pinky___joint_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_2",
+      "property": "Reference2",
+      "component": "Rigid_pinky___joint_3",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_3",
+      "property": "Reference1",
+      "component": "Rigid_finger___joint_2_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_3",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_3_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_4",
+      "property": "Reference1",
+      "component": "Rigid_dowel_pin_15",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_4",
+      "property": "Reference2",
+      "component": "Rigid_dowel_pin_14",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_5",
+      "property": "Reference1",
+      "component": "Rigid_finger___joint_2_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_2_5",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_3_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_3",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_3",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_1_2",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_4",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_4",
+      "property": "Reference2",
+      "component": "Rigid_finger___joint_1",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_5",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_revolute_5",
+      "property": "Reference2",
+      "component": "Rigid_dowel_pin_3",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy",
+      "property": "Reference2",
+      "component": "Drive_01",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_1",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_1",
+      "property": "Reference2",
+      "component": "Drive_02",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_2",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_2",
+      "property": "Reference2",
+      "component": "Drive_03",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_3",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_3",
+      "property": "Reference2",
+      "component": "Drive_04",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_4",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_4",
+      "property": "Reference2",
+      "component": "Drive_05",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_5",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_5",
+      "property": "Reference2",
+      "component": "Drive_06",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_6",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_6",
+      "property": "Reference2",
+      "component": "Drive_07",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_7",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_dc15_a01_horn_dummy_7",
+      "property": "Reference2",
+      "component": "Drive_08",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_xm430",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_xm430",
+      "property": "Reference2",
+      "component": "Drive_09",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_xm430_1",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_xm430_1",
+      "property": "Reference2",
+      "component": "Drive_10",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_xm430_2",
+      "property": "Reference1",
+      "component": "Rigid_root",
+      "subelements": [
+        "",
+        ""
+      ]
+    },
+    {
+      "joint": "Joint_xm430_2",
+      "property": "Reference2",
+      "component": "Drive_11",
+      "subelements": [
+        "",
+        ""
+      ]
+    }
+  ],
+  "joint_reference_roundtrip": {
+    "gui_command": "Assembly_CreateJointRevolute",
+    "gui_reference_fixture_properties": {
+      "Angle": {
+        "type": "App::PropertyAngle",
+        "value": "0.0 deg"
+      },
+      "AngleMax": {
+        "type": "App::PropertyAngle",
+        "value": "0.0 deg"
+      },
+      "AngleMin": {
+        "type": "App::PropertyAngle",
+        "value": "0.0 deg"
+      },
+      "Detach1": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "Detach2": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "Distance": {
+        "type": "App::PropertyLength",
+        "value": "0.0 mm"
+      },
+      "Distance2": {
+        "type": "App::PropertyLength",
+        "value": "0.0 mm"
+      },
+      "EnableAngleMax": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "EnableAngleMin": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "EnableLengthMax": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "EnableLengthMin": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "ExpressionEngine": {
+        "type": "App::PropertyExpressionEngine",
+        "value": "[]"
+      },
+      "JointType": {
+        "type": "App::PropertyEnumeration",
+        "value": "Revolute"
+      },
+      "Label": {
+        "type": "App::PropertyString",
+        "value": "Revolute"
+      },
+      "Label2": {
+        "type": "App::PropertyString",
+        "value": ""
+      },
+      "LengthMax": {
+        "type": "App::PropertyLength",
+        "value": "0.0 mm"
+      },
+      "LengthMin": {
+        "type": "App::PropertyLength",
+        "value": "0.0 mm"
+      },
+      "Offset1": {
+        "type": "App::PropertyPlacement",
+        "value": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+      },
+      "Offset2": {
+        "type": "App::PropertyPlacement",
+        "value": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+      },
+      "Placement1": {
+        "type": "App::PropertyPlacement",
+        "value": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+      },
+      "Placement2": {
+        "type": "App::PropertyPlacement",
+        "value": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]"
+      },
+      "Proxy": {
+        "type": "App::PropertyPythonObject",
+        "value": "JointObject.Joint"
+      },
+      "Reference1": {
+        "type": "App::PropertyXLinkSub",
+        "value": "(<Part object>, ['', ''])",
+        "object": "FixedComponent",
+        "subelements": [
+          "",
+          ""
+        ]
+      },
+      "Reference2": {
+        "type": "App::PropertyXLinkSub",
+        "value": "(<Part object>, ['', ''])",
+        "object": "MovingComponent",
+        "subelements": [
+          "",
+          ""
+        ]
+      },
+      "Suppressed": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      },
+      "Visibility": {
+        "type": "App::PropertyBool",
+        "value": "False"
+      }
+    },
+    "original_vs_resaved": {
+      "joints": 26,
+      "referenced_components_unchanged": 52,
+      "limit_properties_unchanged": true,
+      "max_connector_position_delta_mm": 0.0,
+      "max_connector_quaternion_delta": 0.0
+    },
+    "fresh_gui_sessions": [
+      {
+        "phase": "Neu erzeugte FCStd geöffnet und erneut gespeichert",
+        "gui_event_loop_closed": true,
+        "gui_log_warnings_and_errors": [],
+        "checked_reference_count": 52,
+        "checked_motion_count": 26,
+        "checked_limit_count": 14,
+        "neutral_solver_status": 0,
+        "max_motion_angle_error_deg": 5.684341886080802e-14,
+        "max_connector_gap_after_solve_mm": 1.4210854715202004e-14
+      },
+      {
+        "phase": "Erneut gespeicherte FCStd in neuer Sitzung geöffnet",
+        "gui_event_loop_closed": true,
+        "gui_log_warnings_and_errors": [],
+        "checked_reference_count": 52,
+        "checked_motion_count": 26,
+        "checked_limit_count": 14,
+        "neutral_solver_status": 0,
+        "max_motion_angle_error_deg": 8.526512829121202e-14,
+        "max_connector_gap_after_solve_mm": 2.0097183471152322e-14
+      }
+    ]
+  }
+}
