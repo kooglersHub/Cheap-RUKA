@@ -1,0 +1,8 @@
+/cache/
+/__pycache__/
+/.ruff_cache/
+/assembly.json
+/imports.json
+/parts.json
+/fixedlog.json
+*.bak
