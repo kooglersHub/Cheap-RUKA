@@ -1,0 +1,249 @@
+[
+  {
+    "budget_s": 150.0,
+    "clear": false,
+    "collisions": [
+      {
+        "a": "backhand:1",
+        "b": "tophand - index + middle:1",
+        "deepest_step": null,
+        "depth_mm": 0.0308552159329674,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "the intersection of tophand - index + middle and backhand could not be made (the operation failed: SMLib boolean: operation: solidcore: SmApiBoolean: boolean::api_brep::boolean: stage_failed: classifying the operands into the result failed: the result of two solids keeps faces that bound no material: every region of it is void, so its volume is 0 though faces are left)",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Thumb - Joint 1:1",
+        "b": "Thumb - Joint 2:1",
+        "deepest_step": 0.0,
+        "depth_mm": 0.034299585943120756,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            20.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.028357383420446882
+      },
+      {
+        "a": "Thumb - Joint 1:1",
+        "b": "thumb attachment:1",
+        "deepest_step": 0.0,
+        "depth_mm": 1.0229187735849974,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            20.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 27.426278156592854
+      },
+      {
+        "a": "palm:1",
+        "b": "tophand - index + middle:1",
+        "deepest_step": null,
+        "depth_mm": 0.02772829599969569,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "the intersection of tophand - index + middle and palm could not be made (the operation failed: SMLib boolean: operation: solidcore: SmApiBoolean: boolean::topology_intersector::p1::certified_vertex_gaps: imprinting on a face failed: a merged vertex needs tolerance 0.783795359862308 to cover its certified gaps, which reaches a vertex it does not bound; no tolerance fits (a vertex it would reach lies within its own tolerance of it))",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      }
+    ],
+    "pairs": 190,
+    "samples": 5,
+    "steps": 20,
+    "stopped_at": null,
+    "stopped_by_loop": null,
+    "study": "Griff",
+    "truncated": false
+  },
+  {
+    "budget_s": 150.0,
+    "clear": false,
+    "collisions": [
+      {
+        "a": "backhand:1",
+        "b": "tophand - index + middle:1",
+        "deepest_step": null,
+        "depth_mm": 0.0308552159329674,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "the intersection of tophand - index + middle and backhand could not be made (the operation failed: SMLib boolean: operation: solidcore: SmApiBoolean: boolean::api_brep::boolean: stage_failed: classifying the operands into the result failed: the result of two solids keeps faces that bound no material: every region of it is void, so its volume is 0 though faces are left)",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Thumb - Joint 1:1",
+        "b": "Thumb - Joint 2:1",
+        "deepest_step": 0.0,
+        "depth_mm": 0.034299585943120756,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            20.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.028357383420446882
+      },
+      {
+        "a": "Thumb - Joint 1:1",
+        "b": "thumb attachment:1",
+        "deepest_step": 0.0,
+        "depth_mm": 1.0229187735849974,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            20.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 27.426278156592854
+      },
+      {
+        "a": "palm:1",
+        "b": "tophand - index + middle:1",
+        "deepest_step": null,
+        "depth_mm": 0.02772829599969569,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "the intersection of tophand - index + middle and palm could not be made (the operation failed: SMLib boolean: operation: solidcore: SmApiBoolean: boolean::topology_intersector::p1::certified_vertex_gaps: imprinting on a face failed: a merged vertex needs tolerance 0.783795359862308 to cover its certified gaps, which reaches a vertex it does not bound; no tolerance fits (a vertex it would reach lies within its own tolerance of it))",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      }
+    ],
+    "pairs": 190,
+    "samples": 5,
+    "steps": 20,
+    "stopped_at": null,
+    "stopped_by_loop": null,
+    "study": "DIP zuerst",
+    "truncated": false
+  },
+  {
+    "budget_s": 90.0,
+    "clear": false,
+    "collisions": [
+      {
+        "a": "Motor Panel 1 - Right:1",
+        "b": "XM430:2",
+        "deepest_step": 0.0,
+        "depth_mm": 0.2607800000000893,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 51.18580046189723
+      },
+      {
+        "a": "Part 1:1",
+        "b": "XM430:1",
+        "deepest_step": 0.0,
+        "depth_mm": 0.05000000000000426,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 8.519022798859144
+      },
+      {
+        "a": "Part 1:2",
+        "b": "XM430:2",
+        "deepest_step": 0.0,
+        "depth_mm": 0.05000000000000426,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 8.519022798858845
+      },
+      {
+        "a": "Part 1:3",
+        "b": "XM430:3",
+        "deepest_step": 0.0,
+        "depth_mm": 0.05000000000000426,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 8.519022798858929
+      }
+    ],
+    "pairs": 153,
+    "samples": 3,
+    "steps": 20,
+    "stopped_at": null,
+    "stopped_by_loop": null,
+    "study": "Griff",
+    "truncated": false
+  }
+]

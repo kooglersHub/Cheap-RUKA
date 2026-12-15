@@ -1,6 +1,8 @@
 # RUKA XM430 + XL330 in SolidCraft
 
-Für die bewegliche Hand [RUKA-Mechanik.sc](RUKA-Mechanik.sc) öffnen. [Beugung](Beugung.png) und [Seitenansicht](Seite.png) zeigen Schritt 10. Die [Rückansicht](Rueckseite.png) zeigt die Grundstellung.
+**Aktueller Stand mit elf Seilzügen** – [RUKA-Seilmechanik.sc](RUKA-Seilmechanik.sc) öffnen und die Studie **Griff** oder **DIP zuerst** wählen. [Seilplan](Seilplan.svg) · [Antriebstabelle](Antriebe.csv) · [Bedienung, Zuordnung und Berechnung](Seilmechanik.md) · [Prüfbericht und Reproduktion](Pruefbericht.md). Die freiliegenden Schlauchabschnitte sind angenähert. Der Prüfbericht nennt die offenen Engstellen und Kollisionen.
+
+Für die ursprüngliche bewegliche Hand [RUKA-Mechanik.sc](RUKA-Mechanik.sc) öffnen. [Beugung](Beugung.png) und [Seitenansicht](Seite.png) zeigen Schritt 10. Die [Rückansicht](Rueckseite.png) zeigt die Grundstellung.
 
 ## Starre Ausgangsdatei
 

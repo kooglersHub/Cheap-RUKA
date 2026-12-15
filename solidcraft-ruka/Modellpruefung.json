@@ -1,0 +1,64 @@
+{
+  "sha256": {
+    "RUKA-Mechanik.sc": "0f372f0fbe6dcdc11d1fec1df0a293f009ae254c54576962526672f83323c4ec",
+    "RUKA-Seilmechanik.sc": "1d30a9eb4483a56049ccf38d4ce4296e28c6c6a332774a7419425a82bbdec2be"
+  },
+  "joints": {
+    "revolute": 26,
+    "rigid": 287,
+    "slider": 11
+  },
+  "unchanged_imports": 52,
+  "checked_keyframes": 1554,
+  "baseline_occurrences": 314,
+  "max_transform_delta_after_return": 0.0,
+  "master_mm3": {
+    "XL rechts": 38562.73126638624,
+    "XL links": 38562.73126638624,
+    "XM Platte": 23404.642802458595,
+    "PTFE Deckplatte": 57158.91151932627,
+    "Bodenplatte": 29479.12211950881,
+    "Muster XL": 932.4263587332067,
+    "Muster XM": 1377.9682664192155
+  },
+  "poses": [
+    {
+      "study": "Griff",
+      "step": 5,
+      "max_control_error_deg_or_mm": 4.633848860180478e-12,
+      "max_marker_offset_mm": 8.799460661725409e-07
+    },
+    {
+      "study": "Griff",
+      "step": 10,
+      "max_control_error_deg_or_mm": 4.922640073345974e-11,
+      "max_marker_offset_mm": 2.6166221896498026e-06
+    },
+    {
+      "study": "Griff",
+      "step": 20,
+      "max_control_error_deg_or_mm": 0.0,
+      "max_marker_offset_mm": 5.753312400962914e-14,
+      "return_max_entry": 0.0
+    },
+    {
+      "study": "DIP zuerst",
+      "step": 5,
+      "max_control_error_deg_or_mm": 3.809930149145657e-11,
+      "max_marker_offset_mm": 8.799460661725409e-07
+    },
+    {
+      "study": "DIP zuerst",
+      "step": 10,
+      "max_control_error_deg_or_mm": 4.922640073345974e-11,
+      "max_marker_offset_mm": 2.6166221896498026e-06
+    },
+    {
+      "study": "DIP zuerst",
+      "step": 20,
+      "max_control_error_deg_or_mm": 0.0,
+      "max_marker_offset_mm": 5.753312400962914e-14,
+      "return_max_entry": 0.0
+    }
+  ]
+}

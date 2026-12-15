@@ -1,0 +1,655 @@
+[
+  {
+    "budget_s": 170.0,
+    "clear": false,
+    "collisions": [
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:1",
+        "b": "DC15_A01_CASE_M_DUMMY:1",
+        "deepest_step": null,
+        "depth_mm": 1.5,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:1",
+        "b": "DC15_A01_CASE_M_DUMMY:1",
+        "deepest_step": null,
+        "depth_mm": 0.1411119588947171,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:1",
+        "b": "DC15_A01_HORN_DUMMY:1",
+        "deepest_step": null,
+        "depth_mm": 0.018306333697428012,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:1",
+        "b": "Motor Panel 1 - Right:1",
+        "deepest_step": null,
+        "depth_mm": 0.207989825398883,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Motor Panel 1 - Right:1",
+        "b": "DC15_A01_CASE_M_DUMMY:2",
+        "deepest_step": null,
+        "depth_mm": 0.2079898253990109,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Motor Panel 1 - Right:1",
+        "b": "DC15_A01_CASE_M_DUMMY:3",
+        "deepest_step": null,
+        "depth_mm": 0.2079898253990251,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Motor Panel 1 - Right:1",
+        "b": "DC15_A01_CASE_M_DUMMY:4",
+        "deepest_step": null,
+        "depth_mm": 0.207989825398883,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Motor Panel 2 - Left:1",
+        "b": "DC15_A01_CASE_M_DUMMY:5",
+        "deepest_step": null,
+        "depth_mm": 0.207989825398883,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "Motor Panel 2 - Left:1",
+        "b": "DC15_A01_CASE_M_DUMMY:6",
+        "deepest_step": 0.0,
+        "depth_mm": 0.2079898253990251,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 41.46848903993336
+      },
+      {
+        "a": "Motor Panel 2 - Left:1",
+        "b": "DC15_A01_CASE_M_DUMMY:7",
+        "deepest_step": 0.0,
+        "depth_mm": 0.207989825398883,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 41.46848903991042
+      },
+      {
+        "a": "Motor Panel 2 - Left:1",
+        "b": "DC15_A01_CASE_M_DUMMY:8",
+        "deepest_step": 0.0,
+        "depth_mm": 0.2079898253990251,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 41.46848903993623
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:2",
+        "b": "DC15_A01_CASE_M_DUMMY:2",
+        "deepest_step": null,
+        "depth_mm": 1.5,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:3",
+        "b": "DC15_A01_CASE_M_DUMMY:3",
+        "deepest_step": null,
+        "depth_mm": 1.5,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:4",
+        "b": "DC15_A01_CASE_M_DUMMY:4",
+        "deepest_step": null,
+        "depth_mm": 1.5,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:5",
+        "b": "DC15_A01_CASE_M_DUMMY:5",
+        "deepest_step": null,
+        "depth_mm": 1.5000000000000995,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:6",
+        "b": "DC15_A01_CASE_M_DUMMY:6",
+        "deepest_step": 0.0,
+        "depth_mm": 1.500000000000007,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 100.86889466170842
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:7",
+        "b": "DC15_A01_CASE_M_DUMMY:7",
+        "deepest_step": 0.0,
+        "depth_mm": 1.500000000000007,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 100.86889466171
+      },
+      {
+        "a": "DC15_A01_CASE_B_DUMMY:8",
+        "b": "DC15_A01_CASE_M_DUMMY:8",
+        "deepest_step": 0.0,
+        "depth_mm": 1.5000000000000995,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 100.86889466171317
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:2",
+        "b": "DC15_A01_CASE_M_DUMMY:2",
+        "deepest_step": null,
+        "depth_mm": 0.1411119588944269,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:2",
+        "b": "DC15_A01_HORN_DUMMY:2",
+        "deepest_step": 10.0,
+        "depth_mm": 0.029051082546571703,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.006400847939883057
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:3",
+        "b": "DC15_A01_CASE_M_DUMMY:3",
+        "deepest_step": null,
+        "depth_mm": 0.14111195889442724,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:3",
+        "b": "DC15_A01_HORN_DUMMY:3",
+        "deepest_step": 10.0,
+        "depth_mm": 0.02849452938471069,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.00640085043155387
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:4",
+        "b": "DC15_A01_CASE_M_DUMMY:4",
+        "deepest_step": null,
+        "depth_mm": 0.14111195889471728,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:4",
+        "b": "DC15_A01_HORN_DUMMY:4",
+        "deepest_step": 0.0,
+        "depth_mm": 0.01880908717064335,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.006400846612076526
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:5",
+        "b": "DC15_A01_CASE_M_DUMMY:5",
+        "deepest_step": null,
+        "depth_mm": 0.14111195889471728,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:5",
+        "b": "DC15_A01_HORN_DUMMY:5",
+        "deepest_step": 10.0,
+        "depth_mm": 0.03034567917304664,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.006400848175919421
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:6",
+        "b": "DC15_A01_CASE_M_DUMMY:6",
+        "deepest_step": 0.0,
+        "depth_mm": 0.14111195889442651,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.6076990123495216
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:6",
+        "b": "DC15_A01_HORN_DUMMY:6",
+        "deepest_step": 0.0,
+        "depth_mm": 0.02755778480475204,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.006400846611798462
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:7",
+        "b": "DC15_A01_CASE_M_DUMMY:7",
+        "deepest_step": 0.0,
+        "depth_mm": 0.1411119588947171,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.6076990123523687
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:7",
+        "b": "DC15_A01_HORN_DUMMY:7",
+        "deepest_step": 10.0,
+        "depth_mm": 0.03037597774460774,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.006400848182967873
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:8",
+        "b": "DC15_A01_CASE_M_DUMMY:8",
+        "deepest_step": 0.0,
+        "depth_mm": 0.1411119588944269,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.6076990123495198
+      },
+      {
+        "a": "DC15_A01_CASE_F_DUMMY:8",
+        "b": "DC15_A01_HORN_DUMMY:8",
+        "deepest_step": 0.0,
+        "depth_mm": 0.018807492456780935,
+        "first_step": 0.0,
+        "last_step": 20.0,
+        "not_measured": null,
+        "steps": [
+          [
+            0.0,
+            20.0
+          ]
+        ],
+        "volume_mm3": 0.006400846611797381
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:1",
+        "b": "DC15_A01_HORN_DUMMY:1",
+        "deepest_step": null,
+        "depth_mm": 0.008921631349462191,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:2",
+        "b": "DC15_A01_HORN_DUMMY:2",
+        "deepest_step": null,
+        "depth_mm": 0.013210203088043949,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:3",
+        "b": "DC15_A01_HORN_DUMMY:3",
+        "deepest_step": null,
+        "depth_mm": 0.013294632065192788,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:4",
+        "b": "DC15_A01_HORN_DUMMY:4",
+        "deepest_step": null,
+        "depth_mm": 0.009273582906097434,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:5",
+        "b": "DC15_A01_HORN_DUMMY:5",
+        "deepest_step": null,
+        "depth_mm": 0.013101751783764683,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:6",
+        "b": "DC15_A01_HORN_DUMMY:6",
+        "deepest_step": null,
+        "depth_mm": 0.011967652313886384,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:7",
+        "b": "DC15_A01_HORN_DUMMY:7",
+        "deepest_step": null,
+        "depth_mm": 0.01309874466979215,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      },
+      {
+        "a": "DC15_A01_CASE_M_DUMMY:8",
+        "b": "DC15_A01_HORN_DUMMY:8",
+        "deepest_step": null,
+        "depth_mm": 0.009272539901666864,
+        "first_step": 10.0,
+        "last_step": 10.0,
+        "not_measured": "more than 16 pairs collide: only the first 16 found have their volumes worked out",
+        "steps": [
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "volume_mm3": null
+      }
+    ],
+    "pairs": 1035,
+    "samples": 3,
+    "steps": 20,
+    "stopped_at": null,
+    "stopped_by_loop": null,
+    "study": "Griff",
+    "truncated": false
+  }
+]
